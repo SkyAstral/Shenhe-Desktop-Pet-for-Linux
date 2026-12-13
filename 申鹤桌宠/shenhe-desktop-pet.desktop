@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=申鹤桌宠
+Comment=Q版申鹤桌面陪伴，拖动移动、点击互动、右键菜单
+Exec=/usr/bin/python3 /home/starry/文档/申鹤桌宠/pet.py
+Path=/home/starry/文档/申鹤桌宠
+Icon=/home/starry/文档/申鹤桌宠/assets/shenhe-portrait-v2.png
+Terminal=false
+Categories=Game;Amusement;
+StartupNotify=false
